@@ -13,6 +13,8 @@
 
 最近我把聊天里的选择题缩进了输入框。回答一个小问题，我不想先停下手里的事，再翻一大张卡片。现在看完上面的对话，顺手点一下底下的选项，就能接着往下聊。
 
+我也常常说到一半才想清楚，哪件事最重要。现在，点开我日用版里的任意一条任务，目标就列在下面。改了优先级，最重要的那项会往前排，字也会大一点。要是两个窗口都改了同一段，我可以把两稿放在一起读，再决定留下什么。
+
 [下载 Mac 版](https://github.com/ouhanjun-wq/alma-hud-community/releases/latest)　·　[观看星轨实录](https://github.com/ouhanjun-wq/alma-hud-community/releases/download/v3.1.3/pulse.mp4)　·　[试用离线工作台](https://github.com/ouhanjun-wq/alma-hud-community/releases/download/v3.1.3/Alma-Orbit.html)
 
 ### [六自由度机械臂](https://github.com/ouhanjun-wq/ou)　Arduino Uno R3
