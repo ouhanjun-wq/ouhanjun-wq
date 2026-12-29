@@ -11,9 +11,9 @@
 
 把同一个问题交给几个 AI，让它们先各自作答，再读彼此的方案。遇到分歧，我会沿着星轨回到原话，看看哪条意见有证据，哪条还需要验证。
 
-我最近在打磨一个很小的动作。几个任务一起跑时，谁在等我批准，谁只是在等同伴？在我日用的 5.2 版里，工作板把这两件事分开。点一下待办就能回到原来的会话。碰到简单的三选一，答案就在输入框上方，点一下就回过去了。
+最近我把聊天里的选择题缩进了输入框。回答一个小问题，我不想先停下手里的事，再翻一大张卡片。现在看完上面的对话，顺手点一下底下的选项，就能接着往下聊。
 
-[下载公开版](https://github.com/ouhanjun-wq/alma-hud-community/releases/latest)　·　[观看 5.0 工作板演示](https://github.com/ouhanjun-wq/alma-hud-community/releases/download/v5.0.0/Alma-HUD-5.0.mp4)　·　[试用离线工作台](https://github.com/ouhanjun-wq/alma-hud-community/releases/download/v3.1.3/Alma-Orbit.html)
+[下载 Mac 版](https://github.com/ouhanjun-wq/alma-hud-community/releases/latest)　·　[观看星轨实录](https://github.com/ouhanjun-wq/alma-hud-community/releases/download/v3.1.3/pulse.mp4)　·　[试用离线工作台](https://github.com/ouhanjun-wq/alma-hud-community/releases/download/v3.1.3/Alma-Orbit.html)
 
 ### [六自由度机械臂](https://github.com/ouhanjun-wq/ou)　Arduino Uno R3
 
