@@ -11,7 +11,9 @@
 
 把同一个问题交给几个 AI，让它们先各自作答，再读彼此的方案。遇到分歧，我会沿着星轨回到原话，看看哪条意见有证据，哪条还需要验证。
 
-[下载 Mac 版](https://github.com/ouhanjun-wq/alma-hud-community/releases/latest)　·　[观看星轨实录](https://github.com/ouhanjun-wq/alma-hud-community/releases/download/v3.1.3/pulse.mp4)　·　[试用离线工作台](https://github.com/ouhanjun-wq/alma-hud-community/releases/download/v3.1.3/Alma-Orbit.html)
+我最近在打磨一个很小的动作。几个任务一起跑时，谁在等我批准，谁只是在等同伴？在我日用的 5.2 版里，工作板把这两件事分开。点一下待办就能回到原来的会话。碰到简单的三选一，答案就在输入框上方，点一下就回过去了。
+
+[下载公开版](https://github.com/ouhanjun-wq/alma-hud-community/releases/latest)　·　[观看 5.0 工作板演示](https://github.com/ouhanjun-wq/alma-hud-community/releases/download/v5.0.0/Alma-HUD-5.0.mp4)　·　[试用离线工作台](https://github.com/ouhanjun-wq/alma-hud-community/releases/download/v3.1.3/Alma-Orbit.html)
 
 ### [六自由度机械臂](https://github.com/ouhanjun-wq/ou)　Arduino Uno R3
 
@@ -26,3 +28,5 @@
 ---
 
 <sub>Atelier 纸墨　／　题图取自 Thomas Cole 的 <a href="https://www.metmuseum.org/art/collection/search/10497">The Oxbow</a>，纽约大都会艺术博物馆公共领域馆藏。</sub>
+
+[![Powered by Alma](https://alma.now/badge.svg)](https://alma.now)
