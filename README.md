@@ -1,3 +1,5 @@
+<p align="center"><strong><a href="https://github.com/ouhanjun-wq/alma-hud-community/releases/download/v6.0.2/Studio-6.0.2.html">体验 Alma × HUD 工作台</a></strong>　·　<a href="https://github.com/ouhanjun-wq/alma-hud-community/releases/download/v6.0.2/Workbench-Preview.html">专辑工作板预览</a><br><sub>下载 HTML 文件，用桌面浏览器打开，无需登录。</sub></p>
+
 [![ouhanjun-wq · Atelier · 桌面工具、多模型协作与机械控制](assets/atelier-dusk.webp)](https://github.com/ouhanjun-wq/alma-hud-community#readme)
 
 我做桌面软件，也做机械臂。两件事里，我最喜欢打磨的都是手指刚动、眼睛还在等结果的那一刻。
@@ -12,7 +14,7 @@
 
 [![山醒之前 · Before First Light · 观看六十秒宣传片](https://raw.githubusercontent.com/ouhanjun-wq/alma-hud-community/v6.0.2/studio/atelier602/media/trailer.webp)](https://github.com/ouhanjun-wq/alma-hud-community/releases/download/v6.0.2/Before-First-Light.mp4)
 
-**[下载离线工作台](https://github.com/ouhanjun-wq/alma-hud-community/releases/download/v6.0.2/Studio-6.0.2.html)**　·　[看操作实录](https://github.com/ouhanjun-wq/alma-hud-community/releases/download/v6.0.2/Afternoon-Light.mp4)　·　[6.0.2 更新与安装](https://github.com/ouhanjun-wq/alma-hud-community/releases/tag/v6.0.2)
+[看操作实录](https://github.com/ouhanjun-wq/alma-hud-community/releases/download/v6.0.2/Afternoon-Light.mp4)　·　[6.0.2 更新与安装](https://github.com/ouhanjun-wq/alma-hud-community/releases/tag/v6.0.2)
 
 ## [Atelier](https://github.com/ouhanjun-wq/alma-hud-community/tree/main/studio/skills/atelier)　把设计写成可以重做的动作
 
